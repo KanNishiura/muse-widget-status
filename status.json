@@ -1,0 +1,56 @@
+{
+  "updated_at": "2026-12-10T14:43:00+09:00",
+  "running": [
+    {
+      "title": "Gmailチェック（kannishiura）",
+      "detail": "毎日 9:00 / 15:00、次回は今日15:00"
+    },
+    {
+      "title": "日次トレンドリサーチ",
+      "detail": "note・Threadsの伸びを毎朝リサーチ、次回は明日8:54"
+    }
+  ],
+  "upcoming": [
+    {
+      "title": "家計Threadsの投稿",
+      "when": "今日 20:00",
+      "detail": "生命保険料控除の特例ネタ"
+    },
+    {
+      "title": "note記事15本目を公開",
+      "when": "明日 10:00",
+      "detail": "12月の植物チェックリスト"
+    },
+    {
+      "title": "ぷにタン パイロット結果報告",
+      "when": "明日 15:00",
+      "detail": "v4を見て量産体制を判断"
+    }
+  ],
+  "attention": [
+    {
+      "title": "家計Threads：今夜の投稿文",
+      "detail": "承認待ち（OKなら今夜20:00に投稿）"
+    },
+    {
+      "title": "note記事15本目：たたき台",
+      "detail": "承認待ち（OKなら明日10:00公開）"
+    },
+    {
+      "title": "A8.net 提携申請",
+      "detail": "A8ログインの入力待ち"
+    },
+    {
+      "title": "YouTube コメント固定",
+      "detail": "本人確認の方法（自撮り動画／身分証／履歴）の選択待ち"
+    },
+    {
+      "title": "Canva Pro 返金（¥8,300）",
+      "detail": "Appleの判定待ち"
+    },
+    {
+      "title": "こけの庭 PR #1",
+      "detail": "kataokaKyosuke のレビュー待ち"
+    }
+  ]
+}
