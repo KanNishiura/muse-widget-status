@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-14T02:38:14+09:00",
+  "updated_at": "2026-12-14T07:36:28+09:00",
   "running": [
     {
-      "title": "Gmailチェック",
-      "detail": "毎日 9:00 / 15:00、次回は今日 9:00"
+      "detail": "毎日 9:00 / 15:00、次回は今日 9:00",
+      "title": "Gmailチェック"
     },
     {
-      "title": "日次トレンドリサーチ",
-      "detail": "note・Threadsの伸びを毎朝リサーチ、次回は今日 8:54"
+      "detail": "note・Threadsの伸びを毎朝リサーチ、次回は今日 8:54",
+      "title": "日次トレンドリサーチ"
     },
     {
-      "title": "子供向けYouTube週次リサーチ",
-      "detail": "ぷにタンの伸びる企画を毎週月曜 9:22 に調査"
+      "detail": "ぷにタンの伸びる企画を毎週月曜 9:22 に調査",
+      "title": "子供向けYouTube週次リサーチ"
     }
   ],
   "upcoming": [
     {
-      "title": "進捗ダッシュボード更新",
-      "when": "今日 7:00",
-      "detail": "全プロジェクトの進行状況を自動更新"
-    },
-    {
+      "detail": "note・Threadsのトレンド確認",
       "title": "日次トレンドリサーチ",
-      "when": "今日 8:54",
-      "detail": "note・Threadsのトレンド確認"
+      "when": "今日 8:54"
     },
     {
+      "detail": "新着メールの確認と返信下書き",
       "title": "Gmailチェック 9時",
-      "when": "今日 9:00",
-      "detail": "新着メールの確認と返信下書き"
+      "when": "今日 9:00"
     },
     {
+      "detail": "ぷにタンの企画・投稿頻度を調査",
       "title": "子供向けYouTube週次リサーチ",
-      "when": "今日 9:22",
-      "detail": "ぷにタンの企画・投稿頻度を調査"
+      "when": "今日 9:22"
+    },
+    {
+      "detail": "新着メールの確認と返信下書き",
+      "title": "Gmailチェック 15時",
+      "when": "今日 15:00"
     }
   ],
   "attention": [
     {
-      "title": "アクアリウムゲーム 試遊確認",
-      "detail": "P3A完了。フェーズ0の試遊確認待ち"
+      "detail": "P3A完了。フェーズ0の試遊確認待ち",
+      "title": "アクアリウムゲーム 試遊確認"
     },
     {
-      "title": "afb 審査待ち",
-      "detail": "登録済み。サイト審査と本人認証の結果待ち"
+      "detail": "登録済み。サイト審査と本人認証の結果待ち",
+      "title": "afb 審査待ち"
     },
     {
-      "title": "A8.net 提携申請",
-      "detail": "A8ログインの入力待ち"
+      "detail": "A8ログインの入力待ち",
+      "title": "A8.net 提携申請"
     },
     {
-      "title": "ぷにタン 量産判断",
-      "detail": "総括報告済み。量産体制の判断とチャンネル作成待ち"
+      "detail": "総括報告済み。量産体制の判断とチャンネル作成待ち",
+      "title": "ぷにタン 量産判断"
     },
     {
-      "title": "こけの庭 PR #1",
-      "detail": "kataokaKyosuke のレビュー待ち"
+      "detail": "kataokaKyosuke のレビュー待ち",
+      "title": "こけの庭 PR #1"
     },
     {
-      "title": "Threads宣伝アカウント",
-      "detail": "@kkkpayapaya が表示不可、復旧待ち"
+      "detail": "@kkkpayapaya が表示不可、復旧待ち",
+      "title": "Threads宣伝アカウント"
     }
   ],
   "steps": {
