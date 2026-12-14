@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-15T00:08:13+09:00",
+  "updated_at": "2026-12-15T00:36:18+09:00",
   "running": [
     {
-      "detail": "毎日 9:00 / 15:00、次回は明日 9:00",
-      "title": "Gmailチェック"
+      "title": "Gmailチェック",
+      "detail": "毎日 9:00 / 15:00、次回は今日 9:00"
     },
     {
-      "detail": "note・Threadsの伸びを毎朝リサーチ、次回は明日 8:54",
-      "title": "日次トレンドリサーチ"
+      "title": "日次トレンドリサーチ",
+      "detail": "note・Threadsの伸びを毎朝リサーチ、次回は今日 8:54"
     },
     {
-      "detail": "ぷにタンの伸びる企画を毎週月曜 9:22 に調査",
-      "title": "子供向けYouTube週次リサーチ"
+      "title": "子供向けYouTube週次リサーチ",
+      "detail": "ぷにタンの伸びる企画を毎週月曜 9:22 に調査"
     }
   ],
   "upcoming": [
     {
-      "detail": "進捗・予定の一覧を自動更新",
       "title": "ダッシュボード更新",
-      "when": "明日 7:00"
+      "when": "今日 7:00",
+      "detail": "進捗・予定の一覧を自動更新"
     },
     {
-      "detail": "note・Threadsのトレンド確認",
       "title": "日次トレンドリサーチ",
-      "when": "明日 8:54"
+      "when": "今日 8:54",
+      "detail": "note・Threadsのトレンド確認"
     },
     {
-      "detail": "新着メールの確認と返信下書き",
       "title": "Gmailチェック 9時",
-      "when": "明日 9:00"
+      "when": "今日 9:00",
+      "detail": "新着メールの確認と返信下書き"
     },
     {
-      "detail": "新着メールの確認と返信下書き",
       "title": "Gmailチェック 15時",
-      "when": "明日 15:00"
+      "when": "今日 15:00",
+      "detail": "新着メールの確認と返信下書き"
     }
   ],
   "attention": [
     {
-      "detail": "NISA枠ポスト、20:00予定を過ぎて文面確認待ち",
-      "title": "Threads投稿 文面承認"
+      "title": "横動画→縦動画メーカー",
+      "detail": "6方式の修正版で、同じMOVの再テスト待ち"
     },
     {
-      "detail": "P3A完了。フェーズ0の試遊確認待ち",
-      "title": "アクアリウムゲーム 試遊確認"
+      "title": "Threads投稿 文面承認",
+      "detail": "NISA枠ポスト、文面確認待ち"
     },
     {
-      "detail": "申請受付済み。審査結果のメール待ち",
-      "title": "afb 審査待ち"
+      "title": "アクアリウムゲーム 試遊確認",
+      "detail": "P3A完了。フェーズ0の試遊確認待ち"
     },
     {
-      "detail": "A8ログインの入力待ち",
-      "title": "A8.net 提携申請"
+      "title": "afb 本人認証",
+      "detail": "登録承認済み。1週間以内のSMS本人認証待ち"
     },
     {
-      "detail": "様子見で保留中。台本ストック優先で進行",
-      "title": "ぷにタン チャンネル作成"
+      "title": "A8.net 提携申請",
+      "detail": "A8ログインの入力待ち"
     },
     {
-      "detail": "kataokaKyosuke のレビュー待ち",
-      "title": "こけの庭 PR #1"
+      "title": "こけの庭 PR #1",
+      "detail": "kataokaKyosuke のレビュー待ち"
     }
   ],
   "steps": {
