@@ -1,69 +1,69 @@
 {
-  "updated_at": "2026-12-15T15:37:09+09:00",
+  "updated_at": "2026-12-15T18:36:31+09:00",
   "running": [
     {
-      "detail": "毎日 9:00 / 15:00、次回は明日 9:00",
-      "title": "Gmailチェック"
+      "title": "Gmailチェック",
+      "detail": "毎日 9:00 / 15:00、次回は明日 9:00"
     },
     {
-      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54",
-      "title": "日次トレンドリサーチ"
+      "title": "日次トレンドリサーチ",
+      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54"
     },
     {
-      "detail": "歩数・使用量を30分ごとに反映",
-      "title": "ウィジェット自動更新"
+      "title": "ウィジェット自動更新",
+      "detail": "歩数・使用量を30分ごとに反映"
     }
   ],
   "upcoming": [
     {
-      "detail": "進行状況ダッシュボードの自動更新",
+      "title": "家計Threads投稿",
+      "when": "今日 20:00",
+      "detail": "NISA枠ポストを重複確認して投稿"
+    },
+    {
       "title": "ダッシュボード更新",
-      "when": "明日 7:00"
+      "when": "明日 7:00",
+      "detail": "進行状況ダッシュボードの自動更新"
     },
     {
-      "detail": "note・Threadsのトレンド確認",
       "title": "日次トレンドリサーチ",
-      "when": "明日 8:54"
+      "when": "明日 8:54",
+      "detail": "note・Threadsのトレンド確認"
     },
     {
-      "detail": "新着メールの確認と返信下書き",
       "title": "Gmailチェック 9時",
-      "when": "明日 9:00"
-    },
-    {
-      "detail": "新着メールの確認と返信下書き",
-      "title": "Gmailチェック 15時",
-      "when": "明日 15:00"
+      "when": "明日 9:00",
+      "detail": "新着メールの確認と返信下書き"
     }
   ],
   "attention": [
     {
-      "detail": "12/20までにフォーム回答が必要",
-      "title": "リクルート 記事掲載確認"
+      "title": "リクルート 記事掲載確認",
+      "detail": "12/20までにフォーム回答が必要"
     },
     {
-      "detail": "Disney+提携申請とA8提携申請の入力待ち",
-      "title": "afb / A8 ログイン"
+      "title": "afb審査 / A8ログイン",
+      "detail": "Disney+提携は審査中、A8は入力待ち"
     },
     {
-      "detail": "NISA枠ポスト、文面確認待ち",
-      "title": "Threads投稿 文面承認"
+      "title": "アクアリウムゲーム 試遊確認",
+      "detail": "P3Aで停止中。次フェーズ承認待ち"
     },
     {
-      "detail": "P3Aで停止中。次フェーズ承認待ち",
-      "title": "アクアリウムゲーム 試遊確認"
+      "title": "こけの庭 PR #1",
+      "detail": "kataokaKyosuke のレビュー待ち"
     },
     {
-      "detail": "kataokaKyosuke のレビュー待ち",
-      "title": "こけの庭 PR #1"
+      "title": "ぷにタン 判断待ち",
+      "detail": "声サンプルと第1話台本の方向確認"
     },
     {
-      "detail": "声サンプルと第1話台本の方向確認",
-      "title": "ぷにタン 判断待ち"
+      "title": "Threads @kkkpayapaya",
+      "detail": "プロフィール復旧に本人のサインインが必要"
     }
   ],
   "steps": {
-    "today": 47,
+    "today": 6273,
     "goal": 10000,
     "streak": 0,
     "week": [
@@ -71,13 +71,13 @@
       6286,
       6328,
       8378,
-      2202,
+      2170,
       628,
-      47
+      6273
     ]
   },
   "usage": {
-    "percent": 41,
+    "percent": 42,
     "reset": "12/20 8:54AM リセット",
     "extra": "追加トークン 残り約1B"
   }
