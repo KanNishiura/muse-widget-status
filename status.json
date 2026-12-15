@@ -1,69 +1,69 @@
 {
-  "updated_at": "2026-12-15T20:36:23+09:00",
+  "updated_at": "2026-12-15T21:36:48+09:00",
   "running": [
     {
-      "title": "Gmailチェック",
-      "detail": "毎日 9:00 / 15:00、次回は明日 9:00"
+      "detail": "毎日 9:00 / 15:00、次回は明日 9:00",
+      "title": "Gmailチェック"
     },
     {
-      "title": "日次トレンドリサーチ",
-      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54"
+      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54",
+      "title": "日次トレンドリサーチ"
     },
     {
-      "title": "ウィジェット自動更新",
-      "detail": "歩数・使用量を30分ごとに反映"
+      "detail": "歩数・使用量を30分ごとに反映",
+      "title": "ウィジェット自動更新"
     }
   ],
   "upcoming": [
     {
+      "detail": "進行状況ダッシュボードの自動更新",
       "title": "ダッシュボード更新",
-      "when": "明日 7:00",
-      "detail": "進行状況ダッシュボードの自動更新"
+      "when": "明日 7:00"
     },
     {
+      "detail": "note・Threadsのトレンド確認",
       "title": "日次トレンドリサーチ",
-      "when": "明日 8:54",
-      "detail": "note・Threadsのトレンド確認"
+      "when": "明日 8:54"
     },
     {
+      "detail": "新着メールの確認と返信下書き",
       "title": "Gmailチェック 9時",
-      "when": "明日 9:00",
-      "detail": "新着メールの確認と返信下書き"
+      "when": "明日 9:00"
     },
     {
+      "detail": "新着メールの確認と返信下書き",
       "title": "Gmailチェック 15時",
-      "when": "明日 15:00",
-      "detail": "新着メールの確認と返信下書き"
+      "when": "明日 15:00"
     }
   ],
   "attention": [
     {
-      "title": "リクルート 記事掲載確認",
-      "detail": "12/20までにフォーム回答が必要"
+      "detail": "12/20までにフォーム回答が必要",
+      "title": "リクルート 記事掲載確認"
     },
     {
-      "title": "afb審査 / A8ログイン",
-      "detail": "Disney+提携は審査中、A8は入力待ち"
+      "detail": "Disney+提携は審査中、A8は入力待ち",
+      "title": "afb審査 / A8ログイン"
     },
     {
-      "title": "アクアリウムゲーム 試遊確認",
-      "detail": "P3Aで停止中。次フェーズ承認待ち"
+      "detail": "P3Aで停止中。次フェーズ承認待ち",
+      "title": "アクアリウムゲーム 試遊確認"
     },
     {
-      "title": "こけの庭 PR #1",
-      "detail": "kataokaKyosuke のレビュー待ち"
+      "detail": "kataokaKyosuke のレビュー待ち",
+      "title": "こけの庭 PR #1"
     },
     {
-      "title": "ぷにタン 判断待ち",
-      "detail": "声サンプルと第1話台本の方向確認"
+      "detail": "声サンプルと第1話台本の方向確認",
+      "title": "ぷにタン 判断待ち"
     },
     {
-      "title": "Threads @kkkpayapaya",
-      "detail": "プロフィール復旧に本人のサインインが必要"
+      "detail": "プロフィール復旧に本人のサインインが必要",
+      "title": "Threads @kkkpayapaya"
     }
   ],
   "steps": {
-    "today": 6273,
+    "today": 5718,
     "goal": 10000,
     "streak": 0,
     "week": [
@@ -73,7 +73,7 @@
       8378,
       2170,
       628,
-      6273
+      5718
     ]
   },
   "usage": {
