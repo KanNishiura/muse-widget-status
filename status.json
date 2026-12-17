@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-17T21:36:28+09:00",
+  "updated_at": "2026-12-18T00:08:16+09:00",
   "running": [
     {
-      "detail": "毎日 9:00 / 15:00、次回は明日 9:00",
-      "title": "Gmailチェック"
+      "title": "Gmailチェック",
+      "detail": "毎日 9:00 / 15:00、次回は明日 9:00"
     },
     {
-      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54",
-      "title": "日次トレンドリサーチ"
+      "title": "日次トレンドリサーチ",
+      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54"
     },
     {
-      "detail": "歩数・使用量を30分ごとに反映",
-      "title": "ウィジェット自動更新"
+      "title": "ウィジェット自動更新",
+      "detail": "歩数・使用量を30分ごとに反映"
     }
   ],
   "upcoming": [
     {
-      "detail": "進行状況ダッシュボードの自動更新",
       "title": "ダッシュボード更新",
-      "when": "明日 7:00"
+      "when": "明日 7:00",
+      "detail": "進行状況ダッシュボードの自動更新"
     },
     {
-      "detail": "note・Threadsのトレンド確認",
       "title": "日次トレンドリサーチ",
-      "when": "明日 8:54"
+      "when": "明日 8:54",
+      "detail": "note・Threadsのトレンド確認"
     },
     {
-      "detail": "新着メールの確認と返信下書き",
       "title": "Gmailチェック 9時",
-      "when": "明日 9:00"
+      "when": "明日 9:00",
+      "detail": "新着メールの確認と返信下書き"
     },
     {
-      "detail": "新着メールの確認と返信下書き",
       "title": "Gmailチェック 15時",
-      "when": "明日 15:00"
+      "when": "明日 15:00",
+      "detail": "新着メールの確認と返信下書き"
     }
   ],
   "attention": [
     {
-      "detail": "12/20までにフォーム回答が必要",
-      "title": "リクルート 記事掲載確認"
+      "title": "リクルート 記事掲載確認",
+      "detail": "12/20までにフォーム回答が必要"
     },
     {
-      "detail": "12/22までに承認/拒否の判断が必要",
-      "title": "Google復元用連絡先"
+      "title": "Google復元用連絡先",
+      "detail": "12/22までに承認/拒否の判断が必要"
     },
     {
-      "detail": "Disney+審査中（12/22確認）、A8はログイン入力待ち",
-      "title": "afb審査 / A8入力待ち"
+      "title": "afb審査 / A8入力待ち",
+      "detail": "Disney+審査中（12/22確認）、A8はログイン入力待ち"
     },
     {
-      "detail": "第1話代替版完成、6場面を作り直すか判断待ち",
-      "title": "ぷにタン 判断待ち"
+      "title": "ぷにタン 判断待ち",
+      "detail": "第1話代替版完成、6場面を作り直すか判断待ち"
     },
     {
-      "detail": "kataokaKyosuke のレビュー待ち",
-      "title": "こけの庭 PR #1"
+      "title": "こけの庭 PR #1",
+      "detail": "kataokaKyosuke のレビュー待ち"
     },
     {
-      "detail": "プロフィール復旧に本人のサインインが必要",
-      "title": "Threads @kkkpayapaya"
+      "title": "Threads @kkkpayapaya",
+      "detail": "プロフィール復旧に本人のサインインが必要"
     }
   ],
   "steps": {
-    "today": 7244,
+    "today": 0,
     "goal": 10000,
-    "streak": 1,
+    "streak": 0,
     "week": [
-      6328,
       8378,
       2170,
       628,
       6537,
       15282,
-      7244
+      7244,
+      0
     ]
   },
   "usage": {
