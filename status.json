@@ -1,69 +1,69 @@
 {
-  "updated_at": "2026-12-19T13:08:24+09:00",
+  "updated_at": "2026-12-19T13:36:47+09:00",
   "running": [
     {
-      "detail": "毎日 9:00 / 15:00、次回は今日 15:00",
-      "title": "Gmailチェック"
+      "title": "Gmailチェック",
+      "detail": "毎日 9:00 / 15:00、次回は今日 15:00"
     },
     {
-      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54",
-      "title": "日次トレンドリサーチ"
+      "title": "日次トレンドリサーチ",
+      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54"
     },
     {
-      "detail": "歩数・使用量を30分ごとに反映",
-      "title": "ウィジェット自動更新"
+      "title": "ウィジェット自動更新",
+      "detail": "歩数・使用量を30分ごとに反映"
     }
   ],
   "upcoming": [
     {
-      "detail": "新着メールの確認と返信下書き",
       "title": "Gmailチェック 15時",
-      "when": "今日 15:00"
+      "when": "今日 15:00",
+      "detail": "新着メールの確認と返信下書き"
     },
     {
-      "detail": "進行状況ダッシュボードの自動更新",
       "title": "ダッシュボード更新",
-      "when": "明日 7:00"
+      "when": "明日 7:00",
+      "detail": "進行状況ダッシュボードの自動更新"
     },
     {
-      "detail": "note・Threadsのトレンド確認",
       "title": "日次トレンドリサーチ",
-      "when": "明日 8:54"
+      "when": "明日 8:54",
+      "detail": "note・Threadsのトレンド確認"
     },
     {
-      "detail": "新着メールの確認と返信下書き",
       "title": "Gmailチェック 9時",
-      "when": "明日 9:00"
+      "when": "明日 9:00",
+      "detail": "新着メールの確認と返信下書き"
     }
   ],
   "attention": [
     {
-      "detail": "情報漏洩通知あり、新パスワード設定が必要",
-      "title": "Click パスワード再設定"
+      "title": "Click パスワード再設定",
+      "detail": "情報漏洩通知あり、新パスワード設定が必要"
     },
     {
-      "detail": "リクルート記事確認は明日12/20、Google復元連絡先12/22",
-      "title": "判断待ち2件"
+      "title": "判断待ち2件",
+      "detail": "リクルート記事確認は明日12/20、Google復元連絡先12/22"
     },
     {
-      "detail": "Disney+審査中（12/22確認）、A8はログイン入力待ち",
-      "title": "afb審査 / A8入力待ち"
+      "title": "afb審査 / A8入力待ち",
+      "detail": "Disney+審査中（12/22確認）、A8はログイン入力待ち"
     },
     {
-      "detail": "第1話代替版完成、6場面を作り直すか判断待ち",
-      "title": "ぷにタン 判断待ち"
+      "title": "ぷにタン 判断待ち",
+      "detail": "第1話の作り直し可否と12/22〜25予定の扱い"
     },
     {
-      "detail": "kataokaKyosuke のレビュー待ち",
-      "title": "こけの庭 PR #1"
+      "title": "こけの庭 PR #1",
+      "detail": "kataokaKyosuke のレビュー待ち"
     },
     {
-      "detail": "プロフィール復旧に本人のサインインが必要",
-      "title": "Threads @kkkpayapaya"
+      "title": "Threads @kkkpayapaya",
+      "detail": "プロフィール復旧に本人のサインインが必要"
     }
   ],
   "steps": {
-    "today": 598,
+    "today": 624,
     "goal": 10000,
     "streak": 0,
     "week": [
@@ -73,7 +73,7 @@
       15282,
       7376,
       3375,
-      598
+      624
     ]
   },
   "usage": {
