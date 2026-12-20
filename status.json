@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-21T01:08:14+09:00",
+  "updated_at": "2026-12-21T02:36:44+09:00",
   "running": [
     {
-      "title": "Gmailチェック",
-      "detail": "毎日 9:00 / 15:00、次回は今日 9:00"
+      "detail": "毎日 9:00 / 15:00、次回は今日 9:00",
+      "title": "Gmailチェック"
     },
     {
-      "title": "日次トレンドリサーチ",
-      "detail": "note・Threadsを毎朝リサーチ、次回は今日 8:54"
+      "detail": "note・Threadsを毎朝リサーチ、次回は今日 8:54",
+      "title": "日次トレンドリサーチ"
     },
     {
-      "title": "ウィジェット自動更新",
-      "detail": "歩数・使用量を30分ごとに反映"
+      "detail": "歩数・使用量を30分ごとに反映",
+      "title": "ウィジェット自動更新"
     }
   ],
   "upcoming": [
     {
+      "detail": "進行状況ダッシュボードの自動更新",
       "title": "ダッシュボード更新",
-      "when": "今日 7:00",
-      "detail": "進行状況ダッシュボードの自動更新"
+      "when": "今日 7:00"
     },
     {
+      "detail": "note・Threadsのトレンド確認",
       "title": "日次トレンドリサーチ",
-      "when": "今日 8:54",
-      "detail": "note・Threadsのトレンド確認"
+      "when": "今日 8:54"
     },
     {
+      "detail": "新着メールの確認と返信下書き",
       "title": "Gmailチェック 9時",
-      "when": "今日 9:00",
-      "detail": "新着メールの確認と返信下書き"
+      "when": "今日 9:00"
     },
     {
+      "detail": "子供向けYouTubeの週次リサーチ",
       "title": "ぷにタン週次リサーチ",
-      "when": "今日 9:22",
-      "detail": "子供向けYouTubeの週次リサーチ"
+      "when": "今日 9:22"
     }
   ],
   "attention": [
     {
-      "title": "家計Threads 停止",
-      "detail": "プロフィール停止通知あり、異議申立ての要否判断待ち"
+      "detail": "プロフィール停止通知あり、異議申立ての要否判断待ち",
+      "title": "家計Threads 停止"
     },
     {
-      "title": "Click / 判断待ち",
-      "detail": "Click再設定未確認、Google復元連絡先は12/22"
+      "detail": "Click再設定未確認、Google復元連絡先は12/22",
+      "title": "Click / 判断待ち"
     },
     {
-      "title": "英会話アプリ 実機確認",
-      "detail": "プロトタイプ納品済み、iPhoneで写真・音声確認待ち"
+      "detail": "プロトタイプ納品済み、iPhoneで写真・音声確認待ち",
+      "title": "英会話アプリ 実機確認"
     },
     {
-      "title": "afb審査 / A8入力待ち",
-      "detail": "Disney+審査中（12/22確認）、A8はログイン入力待ち"
+      "detail": "Disney+審査中（12/22確認）、A8はログイン入力待ち",
+      "title": "afb審査 / A8入力待ち"
     },
     {
-      "title": "ぷにタン 判断待ち",
-      "detail": "第1話の作り直し可否と12/22〜25予定の扱い"
+      "detail": "第1話の作り直し可否と12/22〜25予定の扱い",
+      "title": "ぷにタン 判断待ち"
     },
     {
-      "title": "MODALITH「divide」",
-      "detail": "12/25リリース、今日20時ごろ宣伝A、配信リンク掲載先待ち"
+      "detail": "12/25リリース、今日20時ごろ宣伝A、配信リンク掲載先待ち",
+      "title": "MODALITH「divide」"
     }
   ],
   "steps": {
@@ -78,7 +78,6 @@
   },
   "usage": {
     "percent": 6,
-    "reset": "12/27 8:54AM リセット",
-    "extra": "追加トークン 残り約1B"
+    "reset": "12/27 8:54AM リセット"
   }
 }
