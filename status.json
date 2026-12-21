@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T00:08:18+09:00",
+  "updated_at": "2026-12-22T00:36:26+09:00",
   "running": [
     {
       "title": "Gmailチェック",
-      "detail": "毎日 9:00 / 15:00、次回は明日 9:00"
+      "detail": "毎日 9:00 / 15:00、次回は今日 9:00"
     },
     {
       "title": "日次トレンドリサーチ",
-      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54"
+      "detail": "note・Threadsを毎朝リサーチ、次回は今日 8:54"
     },
     {
       "title": "ウィジェット自動更新",
@@ -17,29 +17,29 @@
   "upcoming": [
     {
       "title": "afb Disney+審査確認",
-      "when": "明日 10:00",
+      "when": "今日 10:00",
       "detail": "提携審査の結果を確認"
     },
     {
       "title": "divide宣伝A X投稿",
-      "when": "明日 18:00",
+      "when": "今日 18:00",
       "detail": "未投稿分の再投稿"
     },
     {
       "title": "MODALITH X下書き提示",
-      "when": "明日 20:37",
+      "when": "今日 20:37",
       "detail": "1/23ライブ宣伝、承認後に投稿"
     },
     {
       "title": "divide宣伝B X投稿",
-      "when": "12/23 20:37",
+      "when": "明日 20:37",
       "detail": "MODALITH「divide」宣伝Bの投稿"
     }
   ],
   "attention": [
     {
       "title": "divide宣伝A 未投稿",
-      "detail": "明日18:00に再投稿予定"
+      "detail": "今日18:00に再投稿予定"
     },
     {
       "title": "家計Threads 停止",
@@ -47,7 +47,7 @@
     },
     {
       "title": "Click / 判断待ち",
-      "detail": "Click再設定未確認、Google期限12/22、転職エピソード回答未確認"
+      "detail": "Click再設定未確認、Google期限今日12/22、転職エピソード回答未確認"
     },
     {
       "title": "bitFlyer 実特法届出",
@@ -55,7 +55,7 @@
     },
     {
       "title": "afb審査 / A8入力待ち",
-      "detail": "Disney+審査中（12/22確認）、A8はログイン入力待ち"
+      "detail": "Disney+審査中（今日確認）、A8はログイン入力待ち"
     },
     {
       "title": "ぷにタン 判断待ち",
