@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:08:21+09:00",
+  "updated_at": "2026-12-21T21:36:57+09:00",
   "running": [
     {
       "detail": "毎日 9:00 / 15:00、次回は明日 9:00",
@@ -16,11 +16,6 @@
   ],
   "upcoming": [
     {
-      "detail": "MODALITH「divide」宣伝Aの投稿",
-      "title": "divide宣伝A X投稿",
-      "when": "今日 20:37"
-    },
-    {
       "detail": "提携審査の結果を確認",
       "title": "afb Disney+審査確認",
       "when": "明日 10:00"
@@ -34,12 +29,17 @@
       "detail": "MODALITH「divide」宣伝Bの投稿",
       "title": "divide宣伝B X投稿",
       "when": "12/23 20:37"
+    },
+    {
+      "detail": "実特法届出の提出状況を確認",
+      "title": "bitFlyer届出 期限前確認",
+      "when": "12/28 9:22"
     }
   ],
   "attention": [
     {
-      "detail": "サイト公開・X告知・フォーム復旧済み、管理者宛の着信確認のみ",
-      "title": "MODALITH フォーム確認"
+      "detail": "Xの403ブロックで未投稿、再試行が必要",
+      "title": "divide宣伝A 未投稿"
     },
     {
       "detail": "異議申立て文案用意済み、送信判断待ち",
@@ -50,8 +50,8 @@
       "title": "Click / 判断待ち"
     },
     {
-      "detail": "プロトタイプ納品済み、iPhoneで写真・音声確認待ち",
-      "title": "英会話アプリ 実機確認"
+      "detail": "12/31期限、提出済みか未確認",
+      "title": "bitFlyer 実特法届出"
     },
     {
       "detail": "Disney+審査中（12/22確認）、A8はログイン入力待ち",
