@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22T09:08:19+09:00",
+  "updated_at": "2026-12-22T09:36:47+09:00",
   "running": [
     {
-      "detail": "毎日 9:00 / 15:00、次回は今日 9:00",
+      "detail": "毎日 9:00 / 15:00、次回は今日 15:00",
       "title": "Gmailチェック"
     },
     {
-      "detail": "note・Threadsを毎朝リサーチ、次回は今日 8:54",
+      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54",
       "title": "日次トレンドリサーチ"
     },
     {
@@ -16,24 +16,24 @@
   ],
   "upcoming": [
     {
-      "detail": "note・Threadsの動向を確認",
-      "title": "日次トレンドリサーチ",
-      "when": "今日 8:54"
-    },
-    {
-      "detail": "新着メールを確認",
-      "title": "Gmailチェック",
-      "when": "今日 9:00"
-    },
-    {
       "detail": "提携審査の結果を確認",
       "title": "afb Disney+審査確認",
       "when": "今日 10:00"
     },
     {
+      "detail": "新着メールを確認",
+      "title": "Gmailチェック",
+      "when": "今日 15:00"
+    },
+    {
       "detail": "未投稿分の再投稿",
       "title": "divide宣伝A X投稿",
       "when": "今日 18:00"
+    },
+    {
+      "detail": "1/23ライブ宣伝、承認後に投稿",
+      "title": "MODALITH X 下書き提示",
+      "when": "今日 20:37"
     }
   ],
   "attention": [
