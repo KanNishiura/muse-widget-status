@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-22T10:08:13+09:00",
+  "updated_at": "2026-12-22T10:36:39+09:00",
   "running": [
     {
-      "detail": "毎日 9:00 / 15:00、次回は今日 15:00",
-      "title": "Gmailチェック"
+      "title": "Gmailチェック",
+      "detail": "毎日 9:00 / 15:00、次回は今日 15:00"
     },
     {
-      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54",
-      "title": "日次トレンドリサーチ"
+      "title": "日次トレンドリサーチ",
+      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54"
     },
     {
-      "detail": "歩数・使用量を30分ごとに反映",
-      "title": "ウィジェット自動更新"
+      "title": "ウィジェット自動更新",
+      "detail": "歩数・使用量を30分ごとに反映"
     }
   ],
   "upcoming": [
     {
-      "detail": "提携審査の結果を確認",
-      "title": "afb Disney+審査確認",
-      "when": "今日 10:00"
-    },
-    {
-      "detail": "新着メールを確認",
       "title": "Gmailチェック",
-      "when": "今日 15:00"
+      "when": "今日 15:00",
+      "detail": "新着メールを確認"
     },
     {
-      "detail": "未投稿分の再投稿",
       "title": "divide宣伝A X投稿",
-      "when": "今日 18:00"
+      "when": "今日 18:00",
+      "detail": "未投稿分の再投稿"
     },
     {
-      "detail": "1/23ライブ宣伝、承認後に投稿",
       "title": "MODALITH X 下書き提示",
-      "when": "今日 20:37"
+      "when": "今日 20:37",
+      "detail": "1/23ライブ宣伝、承認後に投稿"
+    },
+    {
+      "title": "divide宣伝B X投稿",
+      "when": "明日 20:37",
+      "detail": "クレジット紹介"
     }
   ],
   "attention": [
     {
-      "detail": "x.com 403、手動/自動投稿の判断待ち（今日18:00予定）",
-      "title": "divide宣伝A 未投稿"
+      "title": "divide宣伝A 未投稿",
+      "detail": "x.com 403、手動/自動投稿の判断待ち（今日18:00予定）"
     },
     {
-      "detail": "異議申立て文案用意済み、送信判断待ち",
-      "title": "家計Threads 停止"
+      "title": "家計Threads 停止",
+      "detail": "異議申立て文案用意済み、送信判断待ち"
     },
     {
-      "detail": "Click再設定未確認、Google期限今日12/22、転職エピソード回答未確認",
-      "title": "Click / 判断待ち"
+      "title": "Click / 判断待ち",
+      "detail": "Click再設定未確認、Google期限今日12/22、転職エピソード回答未確認"
     },
     {
-      "detail": "12/31期限、提出済みか未確認",
-      "title": "bitFlyer 実特法届出"
+      "title": "bitFlyer 実特法届出",
+      "detail": "12/31期限、提出済みか未確認"
     },
     {
-      "detail": "Disney+審査中（今日確認）、A8はログイン入力待ち",
-      "title": "afb審査 / A8入力待ち"
+      "title": "afb審査 / A8入力待ち",
+      "detail": "Disney+審査確認中、A8はログイン入力待ち"
     },
     {
-      "detail": "第1話の作り直し可否と12/22〜25予定の扱い",
-      "title": "ぷにタン 判断待ち"
+      "title": "ぷにタン 判断待ち",
+      "detail": "第1話の作り直し可否と12/22〜25予定の扱い"
     }
   ],
   "steps": {
