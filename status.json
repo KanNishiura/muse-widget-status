@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:36:35+09:00",
+  "updated_at": "2026-12-22T11:36:50+09:00",
   "running": [
     {
       "title": "Gmailチェック",
@@ -23,7 +23,7 @@
     {
       "title": "divide宣伝A X投稿",
       "when": "今日 18:00",
-      "detail": "未投稿分の再投稿"
+      "detail": "X予約投稿済み"
     },
     {
       "title": "MODALITH X 下書き提示",
@@ -33,13 +33,13 @@
     {
       "title": "divide宣伝B X投稿",
       "when": "明日 20:37",
-      "detail": "クレジット紹介"
+      "detail": "クレジット紹介、自動投稿予定"
     }
   ],
   "attention": [
     {
-      "title": "divide宣伝A 未投稿",
-      "detail": "x.com 403、手動/自動投稿の判断待ち（今日18:00予定）"
+      "title": "divide宣伝B 投稿リスク",
+      "detail": "自動投稿予定だがx.com 403の恐れ（明日20:37）"
     },
     {
       "title": "家計Threads 停止",
