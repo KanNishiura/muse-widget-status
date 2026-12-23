@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T00:08:15+09:00",
+  "updated_at": "2026-12-24T00:36:46+09:00",
   "running": [
     {
       "title": "Gmailチェック",
-      "detail": "毎日 9:00 / 15:00、次回は明日 9:00"
+      "detail": "毎日 9:00 / 15:00、次回は今日 9:00"
     },
     {
       "title": "日次トレンドリサーチ",
-      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54"
+      "detail": "note・Threadsを毎朝リサーチ、次回は今日 8:54"
     },
     {
       "title": "ウィジェット自動更新",
@@ -17,22 +17,22 @@
   "upcoming": [
     {
       "title": "進行状況ダッシュボード更新",
-      "when": "明日 7:00",
+      "when": "今日 7:00",
       "detail": "全プロジェクトの状況を自動更新"
     },
     {
       "title": "日次トレンドリサーチ",
-      "when": "明日 8:54",
+      "when": "今日 8:54",
       "detail": "note・Threadsの動向を確認"
     },
     {
       "title": "Gmailチェック",
-      "when": "明日 9:00",
+      "when": "今日 9:00",
       "detail": "新着メールを確認"
     },
     {
       "title": "afb審査確認",
-      "when": "明日 10:00",
+      "when": "今日 10:00",
       "detail": "Hulu・U-NEXT提携審査を確認"
     }
   ],
@@ -55,7 +55,7 @@
     },
     {
       "title": "afb審査 / A8入力待ち",
-      "detail": "Hulu・U-NEXTは12/24、Disney+は12/29再確認、A8はログイン入力待ち"
+      "detail": "Hulu・U-NEXTは今日確認、Disney+は12/29再確認、A8はログイン入力待ち"
     },
     {
       "title": "ぷにタン 判断待ち",
