@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-23T18:08:14+09:00",
+  "updated_at": "2026-12-23T19:36:40+09:00",
   "running": [
     {
-      "title": "Gmailチェック",
-      "detail": "毎日 9:00 / 15:00、次回は明日 9:00"
+      "detail": "毎日 9:00 / 15:00、次回は明日 9:00",
+      "title": "Gmailチェック"
     },
     {
-      "title": "日次トレンドリサーチ",
-      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54"
+      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54",
+      "title": "日次トレンドリサーチ"
     },
     {
-      "title": "ウィジェット自動更新",
-      "detail": "歩数・使用量を30分ごとに反映"
+      "detail": "歩数・使用量を30分ごとに反映",
+      "title": "ウィジェット自動更新"
     }
   ],
   "upcoming": [
     {
+      "detail": "クレジット紹介、自動投稿予定",
       "title": "divide宣伝B X投稿",
-      "when": "今日 20:37",
-      "detail": "クレジット紹介、自動投稿予定"
+      "when": "今日 20:37"
     },
     {
+      "detail": "全プロジェクトの状況を自動更新",
       "title": "進行状況ダッシュボード更新",
-      "when": "明日 7:00",
-      "detail": "全プロジェクトの状況を自動更新"
+      "when": "明日 7:00"
     },
     {
+      "detail": "新着メールを確認",
       "title": "Gmailチェック",
-      "when": "明日 9:00",
-      "detail": "新着メールを確認"
+      "when": "明日 9:00"
     },
     {
+      "detail": "Hulu・U-NEXT提携審査を確認",
       "title": "afb審査確認",
-      "when": "明日 10:00",
-      "detail": "Hulu・U-NEXT提携審査を確認"
+      "when": "明日 10:00"
     }
   ],
   "attention": [
     {
-      "title": "MODALITH X 判断待ち",
-      "detail": "12:00予約投稿は投稿済み、宣伝A未確認、divide B予約切替の判断待ち（今日20:37）"
+      "detail": "12:00予約投稿は投稿済み、宣伝A未確認、divide B予約切替の判断待ち（今日20:37）",
+      "title": "MODALITH X 判断待ち"
     },
     {
-      "title": "家計Threads 停止",
-      "detail": "異議申立て文案用意済み、送信判断待ち"
+      "detail": "異議申立て文案用意済み、送信判断待ち",
+      "title": "家計Threads 停止"
     },
     {
-      "title": "Click / 判断待ち",
-      "detail": "Click再設定未確認、Google期限12/22経過、転職エピソード回答未確認"
+      "detail": "Click再設定未確認、Google期限12/22経過、転職エピソード回答未確認",
+      "title": "Click / 判断待ち"
     },
     {
-      "title": "bitFlyer 実特法届出",
-      "detail": "12/31期限、提出済みか未確認"
+      "detail": "12/31期限、提出済みか未確認",
+      "title": "bitFlyer 実特法届出"
     },
     {
-      "title": "afb審査 / A8入力待ち",
-      "detail": "Hulu・U-NEXTは12/24、Disney+は12/29再確認、A8はログイン入力待ち"
+      "detail": "Hulu・U-NEXTは12/24、Disney+は12/29再確認、A8はログイン入力待ち",
+      "title": "afb審査 / A8入力待ち"
     },
     {
-      "title": "ぷにタン 判断待ち",
-      "detail": "第1話の作り直し可否と12/23・25予定の扱い"
+      "detail": "第1話の作り直し可否と12/25予定の扱い",
+      "title": "ぷにタン 判断待ち"
     }
   ],
   "steps": {
