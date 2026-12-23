@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T09:09:00+09:00",
+  "updated_at": "2026-12-23T09:42:50+09:00",
   "running": [
     {
-      "detail": "毎日 9:00 / 15:00、次回は今日 9:00",
+      "detail": "毎日 9:00 / 15:00、次回は今日 15:00",
       "title": "Gmailチェック"
     },
     {
-      "detail": "note・Threadsを毎朝リサーチ、次回は今日 8:54",
+      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54",
       "title": "日次トレンドリサーチ"
     },
     {
@@ -16,14 +16,14 @@
   ],
   "upcoming": [
     {
-      "detail": "note・Threadsの動向を確認",
-      "title": "日次トレンドリサーチ",
-      "when": "今日 8:54"
+      "detail": "12:00予約投稿が公開されたか確認",
+      "title": "MODALITH X投稿確認",
+      "when": "今日 12:10"
     },
     {
       "detail": "新着メールを確認",
       "title": "Gmailチェック",
-      "when": "今日 9:00"
+      "when": "今日 15:00"
     },
     {
       "detail": "クレジット紹介、自動投稿予定",
@@ -38,7 +38,7 @@
   ],
   "attention": [
     {
-      "detail": "1/23下書き承認待ち、divide B予約切替も判断待ち（今日20:37）",
+      "detail": "divide B予約切替の判断待ち（今日20:37）、宣伝A投稿未確認",
       "title": "MODALITH X 判断待ち"
     },
     {
