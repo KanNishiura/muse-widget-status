@@ -1,69 +1,69 @@
 {
-  "updated_at": "2026-12-24T09:08:19+09:00",
+  "updated_at": "2026-12-24T09:37:00+09:00",
   "running": [
     {
-      "title": "Gmailチェック",
-      "detail": "毎日 9:00 / 15:00、次回は今日 9:00"
+      "detail": "毎日 9:00 / 15:00、次回は今日 15:00",
+      "title": "Gmailチェック"
     },
     {
-      "title": "日次トレンドリサーチ",
-      "detail": "note・Threadsを毎朝リサーチ、次回は今日 8:54"
+      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54",
+      "title": "日次トレンドリサーチ"
     },
     {
-      "title": "ウィジェット自動更新",
-      "detail": "歩数・使用量を30分ごとに反映"
+      "detail": "歩数・使用量を30分ごとに反映",
+      "title": "ウィジェット自動更新"
     }
   ],
   "upcoming": [
     {
-      "title": "日次トレンドリサーチ",
-      "when": "今日 8:54",
-      "detail": "note・Threadsの動向を確認"
-    },
-    {
-      "title": "Gmailチェック",
-      "when": "今日 9:00",
-      "detail": "新着メールを確認"
-    },
-    {
+      "detail": "Hulu・U-NEXT提携審査を確認",
       "title": "afb審査確認",
-      "when": "今日 10:00",
-      "detail": "Hulu・U-NEXT提携審査を確認"
+      "when": "今日 10:00"
     },
     {
+      "detail": "午後の新着メールを確認",
       "title": "Gmailチェック",
-      "when": "今日 15:00",
-      "detail": "午後の新着メールを確認"
+      "when": "今日 15:00"
+    },
+    {
+      "detail": "進行状況を自動更新",
+      "title": "ダッシュボード更新",
+      "when": "明日 7:00"
+    },
+    {
+      "detail": "note・Threadsの動向を確認",
+      "title": "日次トレンドリサーチ",
+      "when": "明日 8:54"
     }
   ],
   "attention": [
     {
-      "title": "MODALITH divide宣伝",
-      "detail": "明日12/25リリース、宣伝Bは未投稿で予約か見送りか判断待ち（Aも未確認）"
+      "detail": "明日12/25リリース、宣伝Bは下書きのみで未投稿（Aも未確認）",
+      "title": "MODALITH divide宣伝"
     },
     {
-      "title": "家計Threads 停止",
-      "detail": "異議申立て文案用意済み、送信判断待ち"
+      "detail": "異議申立て文案用意済み、送信判断待ち",
+      "title": "家計Threads 停止"
     },
     {
-      "title": "Click / 判断待ち",
-      "detail": "Click再設定未確認、Google期限12/22経過、転職エピソード回答未確認"
+      "detail": "Click再設定未確認、Google期限12/22経過、転職エピソード回答未確認",
+      "title": "Click / 判断待ち"
     },
     {
-      "title": "bitFlyer 実特法届出",
-      "detail": "12/31期限、提出済みか未確認"
+      "detail": "12/31期限、提出済みか未確認",
+      "title": "bitFlyer 実特法届出"
     },
     {
-      "title": "afb審査 / A8入力待ち",
-      "detail": "Hulu・U-NEXTは今日確認、Disney+は12/29再確認、A8はログイン入力待ち"
+      "detail": "Hulu・U-NEXTは今日確認、Disney+は12/29再確認、A8はログイン入力待ち",
+      "title": "afb審査 / A8入力待ち"
     },
     {
-      "title": "ぷにタン 判断待ち",
-      "detail": "第1話の作り直し可否と12/25予定の扱い"
+      "detail": "第1話の作り直し可否と12/25予定の扱い",
+      "title": "ぷにタン 判断待ち"
     }
   ],
   "steps": {
-    "today": 0,
+    "today": 1014,
     "goal": 10000,
     "streak": 0,
     "week": [
@@ -72,8 +72,8 @@
       797,
       9016,
       5572,
-      4960,
-      0
+      5840,
+      1014
     ]
   },
   "usage": {
