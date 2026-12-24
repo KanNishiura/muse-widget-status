@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:08:15+09:00",
+  "updated_at": "2026-12-24T10:36:50+09:00",
   "running": [
     {
       "detail": "毎日 9:00 / 15:00、次回は今日 15:00",
@@ -16,11 +16,6 @@
   ],
   "upcoming": [
     {
-      "detail": "Hulu・U-NEXT提携審査を確認",
-      "title": "afb審査確認",
-      "when": "今日 10:00"
-    },
-    {
       "detail": "午後の新着メールを確認",
       "title": "Gmailチェック",
       "when": "今日 15:00"
@@ -34,11 +29,16 @@
       "detail": "note・Threadsの動向を確認",
       "title": "日次トレンドリサーチ",
       "when": "明日 8:54"
+    },
+    {
+      "detail": "朝の新着メールを確認",
+      "title": "Gmailチェック",
+      "when": "明日 9:00"
     }
   ],
   "attention": [
     {
-      "detail": "明日12/25リリース、宣伝Bは下書きのみで未投稿（Aも未確認）",
+      "detail": "明日12/25リリース、宣伝BはX下書き保存済み・未投稿、配信状況確認中",
       "title": "MODALITH divide宣伝"
     },
     {
