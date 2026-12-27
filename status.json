@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T09:08:16+09:00",
+  "updated_at": "2026-12-27T09:37:02+09:00",
   "running": [
     {
-      "detail": "毎日 9:00 / 15:00、次回は今日 9:00",
+      "detail": "毎日 9:00 / 15:00、次回は今日 15:00",
       "title": "Gmailチェック"
     },
     {
-      "detail": "note・Threadsを毎朝リサーチ、次回は今日 8:54",
+      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54",
       "title": "日次トレンドリサーチ"
     },
     {
@@ -16,19 +16,19 @@
   ],
   "upcoming": [
     {
-      "detail": "note・Threadsの動向を確認",
-      "title": "日次トレンドリサーチ",
-      "when": "今日 8:54"
-    },
-    {
-      "detail": "朝の新着メールを確認",
-      "title": "Gmailチェック",
-      "when": "今日 9:00"
-    },
-    {
       "detail": "午後の新着メールを確認",
       "title": "Gmailチェック",
       "when": "今日 15:00"
+    },
+    {
+      "detail": "プロジェクト状況を自動更新",
+      "title": "進行状況ダッシュボード",
+      "when": "明日 7:00"
+    },
+    {
+      "detail": "note・Threadsの動向を確認",
+      "title": "日次トレンドリサーチ",
+      "when": "明日 8:54"
     },
     {
       "detail": "実特法届出の提出状況を確認",
@@ -38,7 +38,7 @@
   ],
   "attention": [
     {
-      "detail": "divide告知と対バン紹介の下書きが投稿待ち、Instagram文面も適用待ち",
+      "detail": "divide告知と対バン紹介の下書きが投稿待ち、Instagramリール文面も投稿待ち",
       "title": "MODALITH X承認待ち"
     },
     {
