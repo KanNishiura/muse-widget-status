@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-27T12:38:15+09:00",
+  "updated_at": "2026-12-27T14:08:16+09:00",
   "running": [
     {
-      "detail": "毎日 9:00 / 15:00、次回は今日 15:00",
-      "title": "Gmailチェック"
+      "title": "Gmailチェック",
+      "detail": "毎日 9:00 / 15:00、次回は今日 15:00"
     },
     {
-      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54",
-      "title": "日次トレンドリサーチ"
+      "title": "日次トレンドリサーチ",
+      "detail": "note・Threadsを毎朝リサーチ、次回は明日 8:54"
     },
     {
-      "detail": "歩数・使用量を30分ごとに反映",
-      "title": "ウィジェット自動更新"
+      "title": "ウィジェット自動更新",
+      "detail": "歩数・使用量を30分ごとに反映"
     }
   ],
   "upcoming": [
     {
-      "detail": "午後の新着メールを確認",
       "title": "Gmailチェック",
-      "when": "今日 15:00"
+      "when": "今日 15:00",
+      "detail": "午後の新着メールを確認"
     },
     {
-      "detail": "プロジェクト状況を自動更新",
       "title": "進行状況ダッシュボード",
-      "when": "明日 7:00"
+      "when": "明日 7:00",
+      "detail": "プロジェクト状況を自動更新"
     },
     {
-      "detail": "note・Threadsの動向を確認",
       "title": "日次トレンドリサーチ",
-      "when": "明日 8:54"
+      "when": "明日 8:54",
+      "detail": "note・Threadsの動向を確認"
     },
     {
-      "detail": "実特法届出の提出状況を確認",
       "title": "bitFlyer期限前確認",
-      "when": "明日 9:22"
+      "when": "明日 9:22",
+      "detail": "実特法届出の提出状況を確認"
     }
   ],
   "attention": [
     {
-      "detail": "12/31期限、あと4日、提出済みか未確認",
-      "title": "bitFlyer 実特法届出"
+      "title": "bitFlyer 実特法届出",
+      "detail": "12/31期限、あと4日、提出済みか未確認"
     },
     {
-      "detail": "異議申立て文案用意済み、送信判断待ち",
-      "title": "家計Threads 停止"
+      "title": "家計Threads 停止",
+      "detail": "異議申立て文案用意済み、送信判断待ち"
     },
     {
-      "detail": "@kkkpayapayaのプロフィール未表示、アプリで再作成待ち",
-      "title": "Threads宣伝アカ"
+      "title": "Threads宣伝アカ",
+      "detail": "@kkkpayapayaのプロフィール未表示、アプリで再作成待ち"
     },
     {
-      "detail": "Click再設定未確認、Google期限12/22経過、転職エピソード回答未確認",
-      "title": "Click / 判断待ち"
+      "title": "Click / 判断待ち",
+      "detail": "Click再設定未確認、Google期限12/22経過、転職エピソード回答未確認"
     },
     {
-      "detail": "Hulu見送り、U-NEXT・Disney+は12/29に再確認、A8は入力待ち、バリューコマースは準備のみ保留",
-      "title": "afb審査 / ASP登録"
+      "title": "afb審査 / ASP登録",
+      "detail": "Hulu見送り、U-NEXT・Disney+は12/29に再確認、A8は入力待ち、バリューコマースは準備のみ保留"
     },
     {
-      "detail": "第1話の作り直し可否、12/25予定は経過し扱い未確認",
-      "title": "ぷにタン 判断待ち"
+      "title": "ぷにタン 判断待ち",
+      "detail": "第1話の作り直し可否、12/25予定は経過し扱い未確認"
     }
   ],
   "steps": {
@@ -78,6 +78,7 @@
   },
   "usage": {
     "percent": 1,
-    "reset": "1/3 8:54AM リセット"
+    "reset": "1/3 8:54AM リセット",
+    "extra": "追加トークン 残り約1B"
   }
 }
