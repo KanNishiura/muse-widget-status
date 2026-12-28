@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T05:37:13+09:00",
+  "updated_at": "2026-12-29T07:37:02+09:00",
   "running": [
     {
       "detail": "毎日 9:00 / 15:00＋重要メール見張り、次回は今日 9:00",
@@ -16,11 +16,6 @@
   ],
   "upcoming": [
     {
-      "detail": "全プロジェクトの状況を自動更新",
-      "title": "進行状況ダッシュボード更新",
-      "when": "今日 7:00"
-    },
-    {
       "detail": "note・Threadsの動向を確認",
       "title": "日次トレンドリサーチ",
       "when": "今日 8:54"
@@ -34,6 +29,11 @@
       "detail": "提携審査の結果を確認（U-NEXTは10:30）",
       "title": "afb Disney+審査確認",
       "when": "今日 10:00"
+    },
+    {
+      "detail": "ANABANTFULLS紹介の下書き提示",
+      "title": "MODALITH X下書き",
+      "when": "今日 20:37"
     }
   ],
   "attention": [
