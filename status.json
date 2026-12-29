@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-30T05:08:14+09:00",
+  "updated_at": "2026-12-30T05:36:36+09:00",
   "running": [
     {
-      "detail": "毎日 9:00 / 15:00＋重要メール見張り、次回は今日 9:00",
-      "title": "Gmailチェック"
+      "title": "Gmailチェック",
+      "detail": "毎日 9:00 / 15:00＋重要メール見張り、次回は今日 9:00"
     },
     {
-      "detail": "note・Threadsを毎朝リサーチ、次回は今日 8:54",
-      "title": "日次トレンドリサーチ"
+      "title": "日次トレンドリサーチ",
+      "detail": "note・Threadsを毎朝リサーチ、次回は今日 8:54"
     },
     {
-      "detail": "歩数・使用量は30分ごと、ステータスは毎時更新",
-      "title": "ウィジェット更新"
+      "title": "ウィジェット更新",
+      "detail": "歩数・使用量は30分ごと、ステータスは毎時更新"
     }
   ],
   "upcoming": [
     {
-      "detail": "進行状況を自動更新",
       "title": "ダッシュボード更新",
-      "when": "今日 7:00"
+      "when": "今日 7:00",
+      "detail": "進行状況を自動更新"
     },
     {
-      "detail": "note・Threadsの動向を確認",
       "title": "日次トレンドリサーチ",
-      "when": "今日 8:54"
+      "when": "今日 8:54",
+      "detail": "note・Threadsの動向を確認"
     },
     {
-      "detail": "朝の新着メールを確認",
       "title": "Gmailチェック",
-      "when": "今日 9:00"
+      "when": "今日 9:00",
+      "detail": "朝の新着メールを確認"
     },
     {
-      "detail": "12/31期限の提出状況を確認",
       "title": "bitFlyer期限前確認",
-      "when": "今日 20:37"
+      "when": "今日 20:37",
+      "detail": "12/31期限の提出状況を確認"
     }
   ],
   "attention": [
     {
-      "detail": "12/31期限、明日まで、提出済みか未確認",
-      "title": "bitFlyer 実特法届出"
+      "title": "bitFlyer 実特法届出",
+      "detail": "12/31期限、明日まで、提出済みか未確認"
     },
     {
-      "detail": "ANABANTFULLS紹介を提示済み、承認待ち",
-      "title": "MODALITH X下書き"
+      "title": "MODALITH X下書き",
+      "detail": "ANABANTFULLS紹介を提示済み、承認待ち"
     },
     {
-      "detail": "家計は申立て送信待ち、宣伝アカは再作成待ち",
-      "title": "Threads 2件"
+      "title": "Threads 2件",
+      "detail": "家計は申立て送信待ち、宣伝アカは再作成待ち"
     },
     {
-      "detail": "Click再設定未確認、Google期限12/22経過、転職エピソード回答未確認",
-      "title": "Click / 判断待ち"
+      "title": "Click / 判断待ち",
+      "detail": "Click再設定未確認、Google期限12/22経過、転職エピソード回答未確認"
     },
     {
-      "detail": "Disney+・U-NEXT未確認、次回1/5確認。A8入力待ち",
-      "title": "afb審査 / ASP登録"
+      "title": "afb審査 / ASP登録",
+      "detail": "Disney+・U-NEXT未確認、次回1/5確認。A8入力待ち"
     },
     {
-      "detail": "第1話の作り直し可否、12/25予定は経過し扱い未確認",
-      "title": "ぷにタン 判断待ち"
+      "title": "ぷにタン 判断待ち",
+      "detail": "第1話の作り直し可否、12/25予定は経過し扱い未確認"
     }
   ],
   "steps": {
@@ -78,7 +78,6 @@
   },
   "usage": {
     "percent": 12,
-    "reset": "1/3 8:54AM リセット",
-    "extra": "追加トークン 残り約1B"
+    "reset": "1/3 8:54AM リセット"
   }
 }
