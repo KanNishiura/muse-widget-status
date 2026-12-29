@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:36:30+09:00",
+  "updated_at": "2026-12-29T21:36:50+09:00",
   "running": [
     {
       "detail": "毎日 9:00 / 15:00＋重要メール見張り、次回は明日 9:00",
@@ -16,11 +16,6 @@
   ],
   "upcoming": [
     {
-      "detail": "ANABANTFULLS紹介の下書き提示",
-      "title": "MODALITH X下書き",
-      "when": "今日 20:37"
-    },
-    {
       "detail": "進行状況を自動更新",
       "title": "ダッシュボード更新",
       "when": "明日 7:00"
@@ -34,6 +29,11 @@
       "detail": "朝の新着メールを確認",
       "title": "Gmailチェック",
       "when": "明日 9:00"
+    },
+    {
+      "detail": "12/31期限の提出状況を確認",
+      "title": "bitFlyer期限前確認",
+      "when": "明日 20:37"
     }
   ],
   "attention": [
@@ -42,12 +42,12 @@
       "title": "bitFlyer 実特法届出"
     },
     {
-      "detail": "異議申立て文案用意済み、送信判断待ち",
-      "title": "家計Threads 停止"
+      "detail": "ANABANTFULLS紹介を提示済み、承認待ち",
+      "title": "MODALITH X下書き"
     },
     {
-      "detail": "@kkkpayapayaのプロフィール未表示、アプリで再作成待ち",
-      "title": "Threads宣伝アカ"
+      "detail": "家計は申立て送信待ち、宣伝アカは再作成待ち",
+      "title": "Threads 2件"
     },
     {
       "detail": "Click再設定未確認、Google期限12/22経過、転職エピソード回答未確認",
