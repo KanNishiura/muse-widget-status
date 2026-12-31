@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:36:37+09:00",
+  "updated_at": "2027-01-01T07:36:33+09:00",
   "running": [
     {
       "title": "Gmailチェック",
@@ -16,11 +16,6 @@
   ],
   "upcoming": [
     {
-      "title": "ダッシュボード更新",
-      "when": "今日 7:00",
-      "detail": "進行状況を自動更新"
-    },
-    {
       "title": "日次トレンドリサーチ",
       "when": "今日 8:54",
       "detail": "note・Threadsの動向を確認"
@@ -34,6 +29,11 @@
       "title": "Gmailチェック",
       "when": "今日 15:00",
       "detail": "午後の新着メールを確認"
+    },
+    {
+      "title": "MODALITH X下書き",
+      "when": "今日 20:37",
+      "detail": "1/23ライブ宣伝の下書きを提示"
     }
   ],
   "attention": [
